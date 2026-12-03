@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "prepared": "2026-12-03",
+  "creator": "Matteo Orlandin / Moorla",
+  "attribution": "Matteo identifies all three original videos as output from his original Kaggle workflow using RealVisXL, combined with his proprietary music-timed editing pipeline. Exact historical checkpoint revision and per-frame generation logs are not supplied with these excerpts.",
+  "scope": "Curated excerpts of existing creative work. These are not new Kaggle or Synomorph end-to-end demonstrations and are not VideoCom model or infrastructure benchmarks.",
+  "delivery": "Contiguous passages with original frame sequence and soundtrack timing. Web copies are scaled for playback and reencoded; there is no new generation, retiming or colour treatment.",
+  "rights": "Published with Matteo's approval for portfolio viewing. No licence to redistribute the footage, music or proprietary implementation is granted.",
+  "clips": [
+    {
+      "title": "City transformation",
+      "file": "media/kaggle-realvisxl-city-transformation.mp4",
+      "sha256": "e1688ed9e6c7fe3d56b09d2c615c9f5a0d21de76cf9ae02af28adb7a71a72bb6",
+      "size_bytes": 3636760,
+      "source_filename": "output_final_169-8.mp4",
+      "source_sha256": "67b6508ceaa535be3591e1f514f280eb847c1690704f72314fd6b038239f1c71",
+      "source_timecode_24fps": {
+        "start_inclusive": "00:00:45:12",
+        "end_exclusive": "00:00:53:12",
+        "format": "HH:MM:SS:FF"
+      },
+      "source_frame_range_zero_based": {
+        "start_inclusive": 1092,
+        "end_exclusive": 1284
+      },
+      "frame_count": 192,
+      "duration_seconds": 8.0,
+      "frame_rate": 24,
+      "web_dimensions_pixels": [
+        1280,
+        726
+      ],
+      "display_aspect_ratio": "30:17",
+      "audio": "AAC, stereo, 44.1 kHz; original soundtrack passage",
+      "poster": {
+        "file": "media/kaggle-realvisxl-city-transformation.jpg",
+        "sha256": "4c36e19a1947793624faf095190c9a3950ba1a32670422f6716f9746194e5233",
+        "source_frame_zero_based": 1238,
+        "source_timecode_24fps": "00:00:51:14"
+      }
+    },
+    {
+      "title": "Performance study",
+      "file": "media/kaggle-realvisxl-performance-study.mp4",
+      "sha256": "0c30bf105f097729499347604784ee36429074ee56685d0e418f7ab75eac8307",
+      "size_bytes": 4876972,
+      "source_filename": "moorla_concert_damage_169-24.mp4",
+      "source_sha256": "6b4e646784198ac5bfeedcb0370ad8f24b79a1a0d1f95f34cc65de987411703c",
+      "source_timecode_24fps": {
+        "start_inclusive": "00:00:39:12",
+        "end_exclusive": "00:00:47:19",
+        "format": "HH:MM:SS:FF"
+      },
+      "source_frame_range_zero_based": {
+        "start_inclusive": 948,
+        "end_exclusive": 1147
+      },
+      "frame_count": 199,
+      "duration_seconds": 8.291666666666666,
+      "frame_rate": 24,
+      "web_dimensions_pixels": [
+        1280,
+        726
+      ],
+      "display_aspect_ratio": "30:17",
+      "audio": "AAC, stereo, 44.1 kHz; original soundtrack passage",
+      "poster": {
+        "file": "media/kaggle-realvisxl-performance-study.jpg",
+        "sha256": "490a4c627303f01c25535005e51253b3d2f6ed6ca9a6aed4cb2d7208e296c6dc",
+        "source_frame_zero_based": 1106,
+        "source_timecode_24fps": "00:00:46:02"
+      }
+    },
+    {
+      "title": "Feedback composition",
+      "file": "media/kaggle-realvisxl-feedback-composition.mp4",
+      "sha256": "e06310db6d87d1210b25de3c43b48e735824dd15f8e302da8d35725a9a640da2",
+      "size_bytes": 2601978,
+      "source_filename": "output_burst_feedback_smart-3.mp4",
+      "source_sha256": "56df44bec521865f12e43d3b25a59b6c30d74c8ef673c0e0b97aa7e87cc7ff6f",
+      "source_timecode_24fps": {
+        "start_inclusive": "00:01:11:12",
+        "end_exclusive": "00:01:19:12",
+        "format": "HH:MM:SS:FF"
+      },
+      "source_frame_range_zero_based": {
+        "start_inclusive": 1716,
+        "end_exclusive": 1908
+      },
+      "frame_count": 192,
+      "duration_seconds": 8.0,
+      "frame_rate": 24,
+      "web_dimensions_pixels": [
+        1280,
+        720
+      ],
+      "display_aspect_ratio": "16:9",
+      "audio": "AAC, stereo, 44.1 kHz; original soundtrack passage",
+      "poster": {
+        "file": "media/kaggle-realvisxl-feedback-composition.jpg",
+        "sha256": "dd83dfd71660b7b986907aaafdd927bc14cbf582fc556472100634655a7bbb02",
+        "source_frame_zero_based": 1736,
+        "source_timecode_24fps": "00:01:12:08"
+      }
+    }
+  ]
+}

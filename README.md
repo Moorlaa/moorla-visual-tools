@@ -1,6 +1,16 @@
 # Moorla visual tools
 
-I develop audiovisual software for my music and video work. The projects span a notebook to native macOS port, a scene based video editor, browser instruments and local diffusion video prototypes.
+I build audiovisual software that connects model output, source footage and musical structure. My work spans a proprietary algorithm for music driven editing, native macOS video applications, interactive visual instruments and local diffusion prototypes.
+
+## Original Kaggle video excerpts
+
+[![Original Kaggle / RealVisXL film excerpt: city transformation](media/kaggle-realvisxl-city-transformation.jpg)](https://github.com/Moorlaa/moorla-visual-tools/raw/refs/heads/main/media/kaggle-realvisxl-city-transformation.mp4)
+
+[**Watch three original RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs combine RealVisXL image processing with my own algorithm for music driven editing and audiovisual finishing.
+
+The excerpts come from the earlier Kaggle workflow. Native applications, later notebook revisions and the separately documented image processing run retain their own execution histories.
+
+## Applications and prototypes
 
 My work covers the native interfaces and the processing paths behind them: source preparation, musical and media clocks, multi source editing, GPU composition, asset reuse and verification of the exported file.
 
@@ -23,4 +33,4 @@ On **27 November 2026**, the shared Moorla Python suite completed **117 tests: 1
 
 **Stack:** Swift/SwiftUI, Python, Metal, PyTorch, FFmpeg, OpenCV, React, TypeScript, Three.js and Tauri.
 
-Documentation showcase. Application source and media remain private.
+Documentation and selected media showcase. Native application source, prompts, credentials and working source media are not distributed here. Selected outputs are published with permission.
