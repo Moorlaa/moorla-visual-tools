@@ -4,7 +4,7 @@ Selected excerpts from my original visual processing workflow using **RealVisXL*
 
 Each clip is a continuous passage from an existing video, with its original soundtrack. Frame order and timing are preserved. The web copies are scaled and encoded for playback at 24 fps.
 
-Start with City transformation and Performance study. Select a poster to open or download the MP4.
+Start with City transformation, then Performance study. Select a poster to open or download the MP4.
 
 ## City transformation
 
