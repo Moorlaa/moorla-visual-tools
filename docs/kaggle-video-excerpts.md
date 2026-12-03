@@ -1,6 +1,6 @@
-# Original Kaggle workflow: video excerpts
+# Original audiovisual workflow: video excerpts
 
-Selected excerpts from my original Kaggle workflow using **RealVisXL**, combined with my own algorithm for music timed editing and compositing. They show how I connect image transformation, visual treatment and musical structure into finished audiovisual work. The implementation remains private.
+Selected excerpts from my original visual processing workflow using **RealVisXL**, combined with my own algorithm for music timed editing and compositing. They show how I connect image transformation, visual treatment and musical structure into finished audiovisual work. The implementation remains private.
 
 Each clip is a continuous passage from an existing video, with its original soundtrack. Frame order and timing are preserved. The web copies are scaled and encoded for playback at 24 fps.
 
@@ -39,6 +39,9 @@ Face footage, layered monitors and night exteriors form a darker, more fragmente
 
 Timecodes use `HH:MM:SS:FF` at 24 fps; the end is exclusive. The [provenance manifest](kaggle-video-provenance.json) records source and delivery hashes, exact frame ranges, output dimensions and poster timestamps. The exports were checked for complete decoding, frame count, duration and correspondence with the source passages.
 
-These are historical outputs from the original Kaggle workflow, as identified by their creator. They document creative transformation and finishing; they are not execution records for the newer Kaggle pipeline or Synomorph. Exact historical checkpoint revisions and run logs are not included. Inference latency, GPU memory, generation cost and service reliability require separate measurements.
+These are historical outputs from the original audiovisual workflow executed with Kaggle CUDA compute, as identified by their creator. They document creative transformation and finishing; they are not execution records for the newer Kaggle pipeline or Synomorph. Exact historical checkpoint revisions and run logs are not included. Inference latency, GPU memory, generation cost and service reliability require separate measurements.
 
 Media is shared for portfolio viewing under the [media rights notice](../RIGHTS.md). The footage, music and proprietary editing implementation are not released under an open source licence.
+
+
+For a source/result comparison, see [generated planet footage before and after my proprietary img2img and finishing](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md). Kaggle identifies the historical GPU hosting context, not the name of the editing algorithm.

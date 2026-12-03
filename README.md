@@ -2,13 +2,19 @@
 
 I build audiovisual software that connects model output, source footage and musical structure. My work spans a proprietary algorithm for music driven editing, native macOS video applications, interactive visual instruments and local diffusion prototypes.
 
-## Original Kaggle video excerpts
+## Source footage and original visual processing
 
-[![Original Kaggle / RealVisXL film excerpt: city transformation](media/kaggle-realvisxl-city-transformation.jpg)](https://github.com/Moorlaa/moorla-visual-tools/raw/refs/heads/main/media/kaggle-realvisxl-city-transformation.mp4)
+| Before img2img | After processing and finishing |
+| --- | --- |
+| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
 
-[**Watch the selected RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs combine RealVisXL image processing with my own algorithm for music driven editing and audiovisual finishing.
+**Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
-The excerpts come from the earlier Kaggle workflow. Native applications, later notebook revisions and the separately documented image processing run retain their own execution histories.
+[Two further source/result comparisons](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md#forest-to-industrial-scenes) document forest footage transformed into industrial scenes. Their reconstructed source-time correspondence is explicit.
+
+## Continuous audiovisual demonstrations
+
+[Watch three original RealVisXL visual excerpts](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md), preserving original music, timing and frame order. They show my proprietary music led editing and audiovisual finishing. Historical outputs, later notebook runs and native applications retain separate execution histories. Kaggle supplied CUDA compute for the notebook workflow; the editing algorithm is my own.
 
 ## Local Apple Silicon profiling
 
@@ -38,3 +44,4 @@ On **27 November 2026**, the shared Moorla Python suite completed **117 tests: 1
 **Stack:** Swift/SwiftUI, Python, Metal, PyTorch, FFmpeg, OpenCV, React, TypeScript, Three.js and Tauri.
 
 Documentation and selected media showcase. Native application source, prompts, credentials and working source media are not distributed here. Selected outputs are published with permission.
+
