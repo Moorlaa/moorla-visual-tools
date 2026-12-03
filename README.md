@@ -10,6 +10,10 @@ I build audiovisual software that connects model output, source footage and musi
 
 The excerpts come from the earlier Kaggle workflow. Native applications, later notebook revisions and the separately documented image processing run retain their own execution histories.
 
+## Local Apple Silicon profiling
+
+[Recorded MPS/Metal image-inference measurements](docs/apple-silicon-profiling.md) document RealVisXL V4.0 Lightning latency on an M3 Pro, with limited sample counts and retained model/output identities. These are separate from native compositor validation, historical creative outputs and text-to-video/cloud benchmarks.
+
 ## Applications and prototypes
 
 My work covers the native interfaces and the processing paths behind them: source preparation, musical and media clocks, multi source editing, GPU composition, asset reuse and verification of the exported file.
