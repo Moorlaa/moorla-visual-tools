@@ -2,7 +2,7 @@
   "version": 1,
   "prepared": "2026-12-03",
   "creator": "Matteo Orlandin / Moorla",
-  "attribution": "Matteo identifies all three original videos as output from his original Kaggle workflow using RealVisXL, combined with his proprietary music-timed editing pipeline. Exact historical checkpoint revision and per-frame generation logs are not supplied with these excerpts.",
+  "attribution": "Matteo identifies all three original videos as output from his original Kaggle workflow using RealVisXL, combined with his proprietary music timed editing pipeline. Exact historical checkpoint revision and per-frame generation logs are not supplied with these excerpts.",
   "scope": "Curated excerpts of existing creative work. These are not new Kaggle or Synomorph end-to-end demonstrations and are not VideoCom model or infrastructure benchmarks.",
   "delivery": "Contiguous passages with original frame sequence and soundtrack timing. Web copies are scaled for playback and reencoded; there is no new generation, retiming or colour treatment.",
   "rights": "Published with Matteo's approval for portfolio viewing. No licence to redistribute the footage, music or proprietary implementation is granted.",

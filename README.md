@@ -6,7 +6,7 @@ I build audiovisual software that connects model output, source footage and musi
 
 [![Original Kaggle / RealVisXL film excerpt: city transformation](media/kaggle-realvisxl-city-transformation.jpg)](https://github.com/Moorlaa/moorla-visual-tools/raw/refs/heads/main/media/kaggle-realvisxl-city-transformation.mp4)
 
-[**Watch three original RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs combine RealVisXL image processing with my own algorithm for music driven editing and audiovisual finishing.
+[**Watch the selected RealVisXL video excerpts**](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md). These historical outputs combine RealVisXL image processing with my own algorithm for music driven editing and audiovisual finishing.
 
 The excerpts come from the earlier Kaggle workflow. Native applications, later notebook revisions and the separately documented image processing run retain their own execution histories.
 
