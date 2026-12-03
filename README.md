@@ -6,7 +6,7 @@ I build audiovisual software that connects model output, source footage and musi
 
 | Before img2img | After processing and finishing |
 | --- | --- |
-| ![Generated planet footage before img2img](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg) | ![Planet scene after proprietary img2img and finishing](https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg) |
+| <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/planet-before.jpg" alt="Generated planet footage before img2img" width="400"> | <img src="https://raw.githubusercontent.com/Moorlaa/synomorph-showcase/main/media/selected-planet-img2img.jpg" alt="Planet scene after proprietary img2img and finishing" width="400"> |
 
 **Generated footage through Synomorph → proprietary img2img and music led finishing.** Synomorph integrates the external generation service; RealVisXL supplies diffusion processing within my own editing/compositing workflow. The pair uses a recorded source-to-output correspondence, not a pixel-aligned model-input/output benchmark. [Comparison and provenance](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md).
 
