@@ -12,6 +12,14 @@ I build audiovisual software that connects model output, source footage and musi
 
 [Two further source/result comparisons](https://github.com/Moorlaa/synomorph-showcase/blob/main/docs/selected-frames.md#forest-to-industrial-scenes) document forest footage transformed into industrial scenes. Their reconstructed source-time correspondence is explicit.
 
+## Native img2img burst
+
+| Source frame | AI burst result |
+| --- | --- |
+| <img src="media/burst-alley-source.jpg" alt="Original alley source frame" width="400"> | <img src="media/burst-alley-result.jpg" alt="Native img2img result with bare branches across the alley" width="400"> |
+
+A later Apple Silicon run using **RealVisXL V5.0 Lightning** within my own timing and composition pipeline. Source and result are traced to the retained execution record. Fine scene details regenerate; this selected still does not establish temporal quality. [Frame correspondence and provenance](docs/img2img-bursts.md).
+
 ## Continuous audiovisual demonstrations
 
 [Watch three original RealVisXL visual excerpts](https://github.com/Moorlaa/moorla-visual-tools/blob/main/docs/kaggle-video-excerpts.md), preserving original music, timing and frame order. They show my proprietary music led editing and audiovisual finishing. Historical outputs, later notebook runs and native applications retain separate execution histories. Kaggle supplied CUDA compute for the notebook workflow; the editing algorithm is my own.
@@ -26,7 +34,7 @@ My work covers the native interfaces and the processing paths behind them: sourc
 
 | Project | Engineering focus | Format |
 | --- | --- | --- |
-| [Moorla Kaggle](docs/moorla-kaggle.md) | Notebook to native port; musical/source alignment; Metal composition; sample verified export | macOS app, version 1.1 |
+| [Moorla Kaggle](docs/moorla-kaggle.md) | Notebook to native port; musical/source alignment; Metal composition; sample verified export | macOS app, versioned verification records |
 | [Moorla Studio](docs/moorla-studio.md) | Full track planning; reproducible excerpts; source bounds and manual controls | macOS prototype, version 0.2 |
 | [Recession Visual Synth](docs/recession-visual-synth.md) | Configurable audio/scene processing; particle rendering; browser/native boundary | Web/Tauri prototype |
 | [Visual Grain, Terminal Diaries and Terminal Universe](docs/visual-experiments.md) | Performance interfaces; prepared versus live generation; media and inference orchestration | Research prototypes |
